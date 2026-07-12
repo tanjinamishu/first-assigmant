@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: whitesmoke;
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    gap: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    align-items: center;
+}
+
+.point {
+    color: gray;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 16px;}
+
+/*banner ar style*/
+
+.banner {
+    position: relative;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.banner img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+.banner-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70%;
+    text-align: center;
+    color: white;
+}
+.banner-content h2 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.banner-content p {
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+.banner-content button {
+    margin-top: 10px;
+}
+
+.Speakers-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    
+}
+.Speakers-section h2{
+    text-align: center;
+    margin-bottom:50px;
+    font-size: 50px;
+}
+
+.speaker-role{
+color: blue;
+font-size: medium;
+
+}
+.profession {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.profession img {
+    width: 100%;
+}
+
+/*4 part start*/
+.pricing-content {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 50px;
+   background-color:white;
+   border: 1px solid;
+   border-radius: 10px;
+}
+
+.pricing-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.pricing-section {
+    display: flex;
+    justify-content:center;
+    align-items:stretch;
+    gap:20px;
+
+}
+.price-title{
+    width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.style{
+    background-color:rgb(74, 61, 151);
+    color: white;
+    padding:20px;
+    border-radius: 15px;
+}
+button{
+    width: 100%;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-top:10px;
+}
+button:hover{
+color: #000;
+}
+
+/*5 part start*/
+.hackathon{
+    border: 1px dotted;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding:20px;
+    text-align:center;
+    color: rgb(53, 70, 70);
+    border-radius: 10px;
+    color: dimgray;
+
+}
+.container{
+    display: flex;
+    justify-content:center;
+    align-items:stretch;
+    gap:20px;
+    
+}
+.hackathon-card{
+    padding: 30px;
+    border-radius: 15px;
+   border: 1px solid;
+   color: black;
+background-color: gray;
+}
+.join:hover{
+    background-color: blueviolet;
+    padding: 12px 20px;
+     border-radius:5px; 
+}
+.join{
+    width: 200px;
+}
+
+.footer{
+    background-color: rgb(12 12 80);
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+}
+
+.footer-contenat {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0px auto;
+    align-items: center;
+    color: #a09999;
+}
